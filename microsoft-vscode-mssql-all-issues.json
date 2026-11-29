@@ -1,5 +1,53 @@
 [
   {
+    "author": "arunwic89",
+    "closedAt": null,
+    "createdAt": "2026-11-25T14:43:51Z",
+    "number": 23338,
+    "state": "OPEN",
+    "url": "https://github.com/microsoft/vscode-mssql/issues/23338",
+    "title": "[Bug]: Dataverse TDS endpoint rejects DATABASEPROPERTYEX when connecting.",
+    "areas": [],
+    "priority": -1,
+    "type": null,
+    "hasArea": false,
+    "hasType": false,
+    "totalReactions": 0,
+    "commentCount": 1
+  },
+  {
+    "author": "Maas92",
+    "closedAt": null,
+    "createdAt": "2026-11-24T11:11:27Z",
+    "number": 23337,
+    "state": "OPEN",
+    "url": "https://github.com/microsoft/vscode-mssql/issues/23337",
+    "title": "[Feature Request]: Add horizontal scroll-lock when multiple queries are run together",
+    "areas": [],
+    "priority": -1,
+    "type": null,
+    "hasArea": false,
+    "hasType": false,
+    "totalReactions": 0,
+    "commentCount": 0
+  },
+  {
+    "author": "ErfanZBehrouzi",
+    "closedAt": null,
+    "createdAt": "2026-11-22T07:17:07Z",
+    "number": 23336,
+    "state": "OPEN",
+    "url": "https://github.com/microsoft/vscode-mssql/issues/23336",
+    "title": "[Feature Request]: Add Wildcard Search Support to Database Object Search/Explorer",
+    "areas": [],
+    "priority": -1,
+    "type": null,
+    "hasArea": false,
+    "hasType": false,
+    "totalReactions": 0,
+    "commentCount": 0
+  },
+  {
     "author": "rgward",
     "closedAt": null,
     "createdAt": "2026-11-20T22:14:07Z",
@@ -177,8 +225,8 @@
     "type": null,
     "hasArea": true,
     "hasType": false,
-    "totalReactions": 1,
-    "commentCount": 0
+    "totalReactions": 3,
+    "commentCount": 1
   },
   {
     "author": "jasonhorner",
@@ -3735,7 +3783,7 @@
     "type": "Feature Request",
     "hasArea": true,
     "hasType": true,
-    "totalReactions": 3,
+    "totalReactions": 4,
     "commentCount": 0,
     "milestone": "Backlog"
   },
@@ -20697,7 +20745,7 @@
     "commentCount": 3
   },
   {
-    "author": "HugoMSFT",
+    "author": "hvbqueiroz",
     "closedAt": "2026-04-09T16:26:39Z",
     "createdAt": "2025-07-28T22:58:11Z",
     "number": 19848,
